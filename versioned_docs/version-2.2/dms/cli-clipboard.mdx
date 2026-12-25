@@ -345,6 +345,7 @@ For programmatic access, the clipboard manager exposes JSON-RPC methods over the
 | `clipboard.getHistory`      | none                                             | Get all history entries       |
 | `clipboard.getEntry`        | `{id: uint64}`                                   | Get entry by ID               |
 | `clipboard.exportEntryFile` | `{id: uint64}`                                   | Export entry as file/URI list |
+| `clipboard.copyFile`        | `{filePaths, cut?}` (`filePath` for one file)    | Copy or cut files             |
 | `clipboard.deleteEntry`     | `{id: uint64}`                                   | Delete entry by ID            |
 | `clipboard.clearHistory`    | none                                             | Clear all history             |
 | `clipboard.search`          | `{query?, limit?, offset?, mimeType?, isImage?}` | Search history                |
